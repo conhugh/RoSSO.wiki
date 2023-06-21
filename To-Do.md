@@ -6,7 +6,7 @@ Connor:
 * create separate “shared results” folder, add Results to gitignore, create Results backup, delete Results contents
 
 Yohan:
-* spaghetti code
+* spaghetti code/info wrangling
 
 New Computational Work:
 
