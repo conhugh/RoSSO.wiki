@@ -1,5 +1,5 @@
 Connor:
-* item 1
+* rename src folder
 
 Yohan:
 * item 1
