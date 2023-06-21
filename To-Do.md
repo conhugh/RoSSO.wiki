@@ -5,12 +5,17 @@ Connor:
 - Finish adding docstrings to strat_viz.py
 * create separate “shared results” folder, add Results to gitignore, create Results backup, delete Results contents
 
+***
+
 Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
 * spaghetti code/info wrangling
 * rename test_spec to sim_spec or similar?
+* upload package to PyPi.org (pip install RoboSurv)?
 
+
+***
 
 New Computational Work:
 - Add and test new objective functions
@@ -20,7 +25,6 @@ New Computational Work:
 - Accelerate computation further either via cloud or UCSB HPC hardware
 
 Nice to have:
-- upload package to PyPi.org (pip install RoboSurv)?
 - Consider including multi-agent formulation for smaller graphs
 - Consider sparsity-aware implementation of parametrization/gradient computation
 - Consider enhancing constraint parametrization for acyclic graphs to include all knowledge
