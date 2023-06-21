@@ -6,6 +6,8 @@ Connor:
 * create separate “shared results” folder, add Results to gitignore, create Results backup, delete Results contents
 
 Yohan:
+* new virtual environment
+* setup.py
 * spaghetti code/info wrangling
 
 New Computational Work:
