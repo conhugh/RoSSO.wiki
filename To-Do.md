@@ -9,6 +9,7 @@ Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
 * spaghetti code/info wrangling
+* rename test_spec to sim_spec or similar?
 
 
 New Computational Work:
