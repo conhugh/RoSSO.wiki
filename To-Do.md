@@ -9,6 +9,7 @@ Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
 * spaghetti code/info wrangling
+* upload package to PyPi.org?
 
 New Computational Work:
 
