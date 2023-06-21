@@ -9,7 +9,7 @@ Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
 * spaghetti code/info wrangling
-* upload package to PyPi.org?
+* upload package to PyPi.org (pip install RoboSurv)?
 
 New Computational Work:
 
