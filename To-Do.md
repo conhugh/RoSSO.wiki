@@ -1,5 +1,6 @@
 Connor:
 * Update README to reflect recent repo reorg
+* Add .vscode folder to .gitignore
 * Finish adding docstrings to strat_viz.py
 * Evaluate GCP cloud compute options, estimate costs
 
@@ -15,7 +16,7 @@ Yohan:
 
 ***
 Repository Cleanup/Maintenance:
-- Add .vscode to gitignore
+- 
 
 New Computational Work:
 - Add and test new objective functions
