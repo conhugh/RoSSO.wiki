@@ -10,6 +10,8 @@ Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
 * spaghetti code/info wrangling
+
+* modify_test_spec.py?
 * rename test_spec to sim_spec or similar?
 * upload package to PyPi.org (pip install RoboSurv)?
 
