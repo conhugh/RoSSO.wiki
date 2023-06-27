@@ -1,5 +1,5 @@
 Connor:
-* Update README to reflect recent repo reorg  ✅ 
+* Update README to reflect recent repo reorg -- Done! ✅ 
 * Add .vscode folder to .gitignore (ask Yohan first)
 * Finish adding docstrings to strat_viz.py
 * Evaluate GCP cloud compute options, estimate costs
