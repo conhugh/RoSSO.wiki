@@ -14,6 +14,8 @@ Yohan:
 
 
 ***
+Repository Cleanup/Maintenance:
+- Add .vscode to gitignore
 
 New Computational Work:
 - Add and test new objective functions
