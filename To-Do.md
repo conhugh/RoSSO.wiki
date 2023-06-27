@@ -11,13 +11,8 @@ Yohan:
 * ~~setup.py~~
 * spaghetti code/info wrangling
 
-* docstrings: "For more information see https://arxiv.org/pdf/2011.07604.pdf"
-* modify_test_spec.py
-* rename test_spec to sim_spec or similar
-* upload package to PyPi.org (pip install RoboSurv)
-
-
 ***
+
 Repository Cleanup/Maintenance:
 - 
 
