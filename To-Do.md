@@ -1,9 +1,7 @@
 Connor:
-* rename src folder
-- Should get rid of wildcard imports
-- Should delete deprecated folder in a single PR so we can come back to in repo history easily
-- Finish adding docstrings to strat_viz.py
-* create separate “shared results” folder, add Results to gitignore, create Results backup, delete Results contents
+* Update README to reflect recent repo reorg
+* Finish adding docstrings to strat_viz.py
+* Evaluate GCP cloud compute options, estimate costs
 
 ***
 
