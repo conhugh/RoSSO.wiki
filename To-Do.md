@@ -3,7 +3,8 @@ Connor:
 * Add .vscode folder to .gitignore (ask Yohan first)
 * Finish adding docstrings to strat_viz.py
 * Evaluate GCP cloud compute options, estimate costs
-
+* Run computation speed comparison for NFO vs regular, MCP vs LCPs
+* Document purpose of wrapper functions and decorators for gradient computation
 ***
 
 Yohan:
