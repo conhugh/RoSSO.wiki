@@ -25,6 +25,7 @@ New Computational Work:
 
 Nice to have:
 - Consider including multi-agent formulation for smaller graphs
+- Consider optimization over both strategy and defense placement simultaneously
 - Consider sparsity-aware implementation of parametrization/gradient computation
 - Consider enhancing constraint parametrization for acyclic graphs to include all knowledge
 - Consider study of improved intitialization approaches
