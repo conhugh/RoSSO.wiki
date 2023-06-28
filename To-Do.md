@@ -9,7 +9,7 @@ Connor:
 Yohan:
 * ~~new virtual environment~~
 * ~~setup.py~~
-* spaghetti code/info wrangling
+* spaghetti code/info wrangling (strat_comp.py, strat_opt.py)
 
 ***
 
