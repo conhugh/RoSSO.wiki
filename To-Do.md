@@ -24,8 +24,6 @@ New Computational Work:
 - Accelerate computation further either via cloud or UCSB HPC hardware
 
 Nice to have:
-- Consider including multi-agent formulation for smaller graphs
-- Consider optimization over both strategy and defense placement simultaneously
 - Consider sparsity-aware implementation of parametrization/gradient computation
 - Consider enhancing constraint parametrization for acyclic graphs to include all knowledge
 - Consider study of improved initialization approaches
@@ -33,7 +31,7 @@ Nice to have:
 ***
 
 Paper results:
-- SF graph with travel times
-- multiagent on SF graph with travel times
-- heterogeneous attack duration: simultaneously optimize defense placement and transition matrix
-- 
+-
+* SF graph with travel times
+* multi-agent on SF graph with travel times
+* heterogeneous attack duration: simultaneously optimize defense placement and transition matrix
