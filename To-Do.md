@@ -8,9 +8,7 @@ Connor:
 ***
 
 Yohan:
-* ~~new virtual environment~~
-* ~~setup.py~~
-* spaghetti code/info wrangling (strat_comp.py, strat_opt.py)
+* spaghetti code/info wrangling (strat_opt.py)
 
 ***
 
@@ -29,4 +27,12 @@ Nice to have:
 - Consider optimization over both strategy and defense placement simultaneously
 - Consider sparsity-aware implementation of parametrization/gradient computation
 - Consider enhancing constraint parametrization for acyclic graphs to include all knowledge
-- Consider study of improved intitialization approaches
+- Consider study of improved initialization approaches
+
+***
+
+Paper results:
+- SF graph with travel times
+- multiagent on SF graph with travel times
+- heterogeneous attack duration: simultaneously optimize defense placement and transition matrix
+- 
