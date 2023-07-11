@@ -6,7 +6,6 @@ Connor:
 * Try running optimization process on a GCP VM using free credits
 * Run computation speed comparison for NFO vs regular, MCP vs LCPs
 * Document purpose of wrapper functions and decorators for gradient computation
-***
 
 Yohan:
 -
