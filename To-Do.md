@@ -1,4 +1,5 @@
 Connor:
+-
 * Update README to reflect recent repo reorg -- Done! ✅ 
 * Add .vscode folder to .gitignore (ask Yohan first)
 * Finish adding docstrings to strat_viz.py
@@ -8,6 +9,7 @@ Connor:
 ***
 
 Yohan:
+-
 * spaghetti code/info wrangling (strat_opt.py)
 
 ***
