@@ -10,6 +10,8 @@ Connor:
 Yohan:
 -
 * spaghetti code/info wrangling (strat_opt.py)
+* Figure out how to push scheduling (at least for learning rate) into Optax
+* Add and test new objective functions
 
 ***
 
@@ -17,8 +19,6 @@ Repository Cleanup/Maintenance:
 - 
 
 New Computational Work:
-- Add and test new objective functions
-- Figure out how to push scheduling (at least for learning rate) into Optax
 - Will need a more organized comparison of optimizer performance
     - May require improvements to test_spec approach
 - Accelerate computation further either via cloud or UCSB HPC hardware
