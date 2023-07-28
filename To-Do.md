@@ -12,6 +12,7 @@ Yohan:
 * Spaghetti wrangling (strat_opt.py)
 * ~~Figure out how to push scheduling (at least for learning rate) into Optax~~
 * Add and test new objective functions
+* unit testing objective functions
 
 ***
 
