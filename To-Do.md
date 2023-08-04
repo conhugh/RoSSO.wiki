@@ -32,4 +32,4 @@ Paper results:
 -
 * SF graph with travel times
 * multi-agent on SF graph (with travel times)
-* heterogeneous attack duration: simultaneously optimize defense placement and transition matrix
+* heterogeneous attack duration: simultaneously optimize defense placement and transition matrix (mixed integer program might be problematic)
