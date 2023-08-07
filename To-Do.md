@@ -1,7 +1,7 @@
 Connor:
 -
 * Update README to reflect recent repo reorg -- Done! ✅ 
-* Add .vscode folder to .gitignore (ask Yohan first)
+* Extend graph encoding/decoding to handle weighted env graphs
 * Finish adding docstrings to strat_viz.py
 * Try running optimization process on a GCP VM using free credits
 * Run computation speed comparison for NFO vs regular, MCP vs LCPs
