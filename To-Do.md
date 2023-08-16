@@ -9,7 +9,7 @@ Connor:
 
 Yohan:
 -
-* Unit testing objective functions
+* Get ready to run code on Google cloud
 
 ***
 
