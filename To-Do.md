@@ -18,6 +18,7 @@ Repository Cleanup/Maintenance:
 
 New Computational Work:
 - Try jitting convg_check
+- Figure out why first iteration with each randomly initialized P matrix takes ~100 sec
 - Will need a more organized comparison of optimizer performance
     - May require improvements to test_spec approach
 - Accelerate computation further either via cloud hardware
