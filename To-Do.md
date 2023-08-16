@@ -17,6 +17,8 @@ Repository Cleanup/Maintenance:
 - 
 
 New Computational Work:
+- Try using abs_Q_diff_sum as convergence metric (to avoid comp_P_param every iteration)
+- Try jitting convg_check
 - Will need a more organized comparison of optimizer performance
     - May require improvements to test_spec approach
 - Accelerate computation further either via cloud or UCSB HPC hardware
