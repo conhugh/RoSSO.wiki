@@ -31,6 +31,6 @@ Nice to have:
 
 Paper results:
 -
-* SF graph with travel times
+* SF graph with travel times (Stackelberg, mean hitting time, return-time entropy)
 * multi-agent on SF graph (with travel times)
 * heterogeneous attack duration: co-optimize defense placement and transition matrix
