@@ -9,6 +9,7 @@ Connor:
 
 Yohan:
 -
+* Enforce stationary distribution constraint
 * Get ready to run code on Google cloud
 
 ***
