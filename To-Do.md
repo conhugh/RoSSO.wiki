@@ -33,4 +33,4 @@ Paper results:
 -
 * SF graph with travel times and stationary distribution constraint (Stackelberg, mean hitting time, return-time entropy)
 * heterogeneous multi-agent on SF graph with travel times (Stackelberg, mean hitting time)
-* heterogeneous attack duration Stackelberg: co-optimize defense placement and transition matrix
+* heterogeneous attack duration Stackelberg: co-optimize defense placement and transition matrix (SF graph?)
