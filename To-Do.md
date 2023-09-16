@@ -3,34 +3,23 @@ Connor:
 * Update README to reflect recent repo reorg -- Done! ✅ 
 * Extend graph encoding/decoding to handle weighted env graphs
 * Finish adding docstrings to strat_viz.py
-* Try running optimization process on a GCP VM using free credits
 * Run computation speed comparison for NFO vs regular, MCP vs LCPs
 * Document purpose of wrapper functions and decorators for gradient computation
 
 Yohan:
 -
-* Enforce stationary distribution constraint
-* Get ready to run code on Google cloud
 
 ***
 
 Repository Cleanup/Maintenance:
-- 
-
-New Computational Work:
-- Will need a more organized comparison of optimizer performance
-    - May require improvements to test_spec approach
-- Accelerate computation further via cloud hardware
+- cleanly handle choice of objective function (and associated parameters)
+- maximize code reuse in strat_comp.py
+- docstrings and comments
 
 Nice to have:
+- Consider implementing TSP heuristic for cyclic strategies
 - Consider sparsity-aware implementation of parametrization/gradient computation
 - Consider enhancing constraint parametrization for acyclic graphs to include all knowledge
 - Consider study of improved initialization approaches
 
 ***
-
-Paper results:
--
-* SF graph with travel times and stationary distribution constraint (Stackelberg, mean hitting time, return-time entropy)
-* heterogeneous multi-agent on SF graph with travel times (Stackelberg, mean hitting time)
-* heterogeneous attack duration Stackelberg: co-optimize defense placement and transition matrix (SF graph?)
