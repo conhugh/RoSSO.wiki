@@ -1,5 +1,5 @@
 ## Intro/Motivation
-Hello, my name is Yohan John, and I am pleased to share our work on robotic surveillance in an adversarial setting. We introduce RoSSO, a Python package for optimizing Markov chains that represent stochastic patrol strategies. More details on the value proposition of this software are given in the manuscript. I'm currently on the landing page for the repository on GitHub. We can see the top level of the file structure and the README below. Documentation and examples for installing and using the package are provided. With that, I will jump to a demonstration of how the optimized strategies from RoSSO could be deployed.
+Hello, my name is Yohan John, and I am excited to share our work on robotic surveillance in an adversarial setting. We introduce RoSSO, a Python package for optimizing Markov chains that represent stochastic patrol strategies. More details on the value proposition of this software are given in the manuscript. I'm currently on the landing page for the repository on GitHub. We can see the top level of the file structure and the README below. Documentation and examples for installing and using the package are provided. With that, I will jump to a demonstration of how the optimized strategies from RoSSO could be deployed.
 
 ## Single-Robot Results
 
