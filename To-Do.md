@@ -23,3 +23,8 @@ Nice to have:
 - Consider study of improved initialization approaches
 
 ***
+
+To Do (11/7):
+-
+strat_comp.py:
+- docstrings
