@@ -27,4 +27,13 @@ Nice to have:
 To Do (11/7):
 -
 strat_comp.py:
-- docstrings
+- docstrings (big docstring for loss functions, 1-liner for others)
+strat_opt.py:
+- keep test_spec contents bundled and pass into run_test() - decide on best way to pass parameters to inner functions
+- look into cleaner ways to unpack different sets of parameters for different objective functions (so we can pass the right parameters to grad functions)
+- consider moving precomputation from run_test() into its own function
+- consider moving gradient computation into its own function
+- consider moving trackvals into their own function
+- use incremental mean calculation in cnvg_check() for speedup!
+test_spec.py:
+- how can we make better use of the TestSpec object? (unpack method?)
