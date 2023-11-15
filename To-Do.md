@@ -26,7 +26,7 @@ Nice to have:
 
 To Do (Nov.):
 -
-- merge local branches with main
+- merge local branches with main!
 
 strat_comp.py:
 - docstrings (big docstring for loss functions, 1-liner for others)
