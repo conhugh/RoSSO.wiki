@@ -24,9 +24,14 @@ Nice to have:
 
 ***
 
-To Do (Nov.):
+To Do (Dec.):
 -
-- merge local branches with main!
+
+Next Steps:
+- 1 .json file per optimization run
+- Custom classes: ProblemSpec (if we see a compelling reason, we can add a lower level - OptimizationSpec)
+- Trackers/metrics 
+- User guide/documentation
 
 strat_comp.py:
 - docstrings (big docstring for loss functions, 1-liner for others)
