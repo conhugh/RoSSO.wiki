@@ -32,6 +32,7 @@ Next Steps:
 - Custom classes: ProblemSpec (if we see a compelling reason, we can add a lower level - OptimizationSpec)
 - Trackers/metrics 
 - User guide/documentation
+- Can we just use value_and_grad() and eliminate compute_gradient()?
 
 strat_comp.py:
 - docstrings (big docstring for loss functions, 1-liner for others)
