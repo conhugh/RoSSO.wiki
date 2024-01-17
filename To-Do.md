@@ -47,3 +47,5 @@ strat_opt.py:
 
 test_spec.py:
 - how can we make better use of the TestSpec object? (unpack method?)
+
+- freeze polished snapshot
