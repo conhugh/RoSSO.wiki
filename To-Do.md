@@ -40,7 +40,5 @@ strat_opt.py:
 - C: consider moving trackvals into their own function
 - Y: use incremental mean calculation in cnvg_check() for speedup!
 
-test_spec.py:
-- how can we make better use of the TestSpec object? (unpack method?)
-
+Eventually:
 - freeze polished snapshot
