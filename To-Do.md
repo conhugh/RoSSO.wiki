@@ -29,14 +29,13 @@ To Do (Dec.):
 
 Next Steps:
 - C: Trackers/metrics 
-- User guide/documentation
 - Y: Can we just use value_and_grad() and eliminate compute_gradient()?
+- User guide/documentation
 
 strat_comp.py:
 - docstrings (big docstring for loss functions, 1-liner for others)
 
 strat_opt.py:
-- consider moving precomputation from run_test() into its own function
 - C: consider moving trackvals into their own function
 - Y: use incremental mean calculation in cnvg_check() for speedup!
 
