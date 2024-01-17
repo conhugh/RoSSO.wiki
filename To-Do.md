@@ -41,3 +41,4 @@ strat_opt.py:
 
 Eventually:
 - freeze polished snapshot
+- remove old files from repo 
