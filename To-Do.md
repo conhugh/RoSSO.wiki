@@ -37,7 +37,7 @@ strat_comp.py:
 
 strat_opt.py:
 - C: consider moving trackvals into their own function
-- Y: use incremental mean calculation in cnvg_check() for speedup!
+- Y: use incremental mean calculation in cnvg_check() for speedup [UPDATE: makes no appreciable difference]
 
 Eventually:
 - freeze polished snapshot
