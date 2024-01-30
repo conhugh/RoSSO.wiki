@@ -29,7 +29,7 @@ To Do (Dec.):
 
 Next Steps:
 - C: Trackers/metrics 
-- Y: Can we just use value_and_grad() and eliminate compute_gradient()?
+- Y: Can we just use value_and_grad() and eliminate compute_gradient()? [UPDATE: yes]
 - User guide/documentation
 
 strat_comp.py:
