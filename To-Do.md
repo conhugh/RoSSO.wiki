@@ -56,6 +56,8 @@ ICRA Revisions:
 - Mention that choice of defense budget in results is for direct comparison
 - Eqs. (10),(11)
 
+-
+
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
 - Consider exploring different budgets B
