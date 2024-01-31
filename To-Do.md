@@ -42,3 +42,21 @@ strat_opt.py:
 Eventually:
 - freeze polished snapshot
 - remove old files from repo 
+
+ICRA Revisions:
+- See if we can find room for few more sentences on big picture motivation
+- Add suggested references to intro
+- Emphasize that JAX hasn't been used much previously for multi-robot patrolling
+- Emphasize that results are for arbitrary graph topology
+- Mention that patrol strategy is computed offline and stored for sampling/route generation
+- Consider exploring different budgets B
+- Emphasize that multi-robot results are fully distributed (no communication required)
+- Emphasize that heatmaps show probabilities (transition matrix)
+- Eqs. (10),(11)
+Nice-to-haves:
+- Run more instances to compare against MATLAB code
+- Run more instances of multi-robot
+
+
+
+
