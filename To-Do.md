@@ -51,12 +51,14 @@ ICRA Revisions:
 - Emphasize that JAX hasn't been used much previously for multi-robot patrolling
 - Emphasize that results are for arbitrary graph topology
 - Mention that patrol strategy is computed offline and stored for sampling/route generation
-- Consider exploring different budgets B
 - Emphasize that multi-robot results are fully distributed (no communication required)
 - Emphasize that heatmaps show probabilities (transition matrix)
+- Mention that choice of defense budget in results is for direct comparison
 - Eqs. (10),(11)
+
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
+- Consider exploring different budgets B
 
 
 
