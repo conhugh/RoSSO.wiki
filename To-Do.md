@@ -43,6 +43,8 @@ Eventually:
 - freeze polished snapshot
 - remove old files from repo 
 
+***
+
 ICRA Revisions:
 - See if we can find room for few more sentences on big picture motivation
 - Add suggested references to intro
