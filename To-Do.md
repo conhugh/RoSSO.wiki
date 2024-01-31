@@ -55,7 +55,6 @@ ICRA Revisions:
 - Emphasize that multi-robot results are fully distributed (no communication required)
 - Emphasize that heatmaps show probabilities (transition matrix)
 - Eqs. (10),(11)
-Nice-to-haves:
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
 
