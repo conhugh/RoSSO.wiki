@@ -54,7 +54,7 @@ ICRA Revisions:
 - Emphasize that multi-robot results are fully distributed (no communication required) [DONE]
 - Emphasize that heatmaps show probabilities (transition matrix) [DONE]
 - Mention that choice of defense budget in results is for direct comparison [DONE]
-- Eqs. (10),(11)
+- Eqs. (10),(11) [DONE]
 
 -
 
