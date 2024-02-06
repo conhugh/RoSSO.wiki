@@ -48,7 +48,7 @@ Eventually:
 ICRA Revisions:
 - See if we can find room for few more sentences on big picture motivation
 - Add suggested references to intro [DONE]
-- Emphasize that JAX hasn't been used much previously for multi-robot patrolling
+- Emphasize that JAX hasn't been used much previously for multi-robot patrolling [DONE]
 - Emphasize that results are for arbitrary graph topology [DONE]
 - Mention that patrol strategy is computed offline and stored for sampling/route generation [DONE]
 - Emphasize that multi-robot results are fully distributed (no communication required) [DONE]
