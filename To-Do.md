@@ -52,7 +52,7 @@ ICRA Revisions:
 - Emphasize that results are for arbitrary graph topology [DONE]
 - Mention that patrol strategy is computed offline and stored for sampling/route generation [DONE]
 - Emphasize that multi-robot results are fully distributed (no communication required) [DONE]
-- Emphasize that heatmaps show probabilities (transition matrix)
+- Emphasize that heatmaps show probabilities (transition matrix) [DONE]
 - Mention that choice of defense budget in results is for direct comparison
 - Eqs. (10),(11)
 
