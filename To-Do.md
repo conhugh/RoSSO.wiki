@@ -53,7 +53,7 @@ ICRA Revisions:
 - Mention that patrol strategy is computed offline and stored for sampling/route generation [DONE]
 - Emphasize that multi-robot results are fully distributed (no communication required) [DONE]
 - Emphasize that heatmaps show probabilities (transition matrix) [DONE]
-- Mention that choice of defense budget in results is for direct comparison
+- Mention that choice of defense budget in results is for direct comparison [DONE]
 - Eqs. (10),(11)
 
 -
