@@ -55,7 +55,7 @@ ICRA Revisions:
 - Emphasize that heatmaps show probabilities (transition matrix) [DONE]
 - Mention that choice of defense budget in results is for direct comparison [DONE]
 - Eqs. (10),(11) [DONE]
-- test_spec.py?
+- Update RoSSO section to reflect latest oop version of codebase
 
 -
 
