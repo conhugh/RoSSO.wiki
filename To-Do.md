@@ -46,7 +46,6 @@ Eventually:
 ***
 
 ICRA Revisions:
-- See if we can find room for few more sentences on big picture motivation
 - Add suggested references to intro [DONE]
 - Emphasize that JAX hasn't been used much previously for multi-robot patrolling [DONE]
 - Emphasize that results are for arbitrary graph topology [DONE]
@@ -55,9 +54,11 @@ ICRA Revisions:
 - Emphasize that heatmaps show probabilities (transition matrix) [DONE]
 - Mention that choice of defense budget in results is for direct comparison [DONE]
 - Eqs. (10),(11) [DONE]
-- Update RoSSO section to reflect latest oop version of codebase
+- Update RoSSO section to reflect latest oop version of codebase [TO DO]
 
--
+Metric Tracking:
+- Just pass (P, problem_params) to all metrics for now
+- Start with memoryless (non-differential) metrics
 
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
