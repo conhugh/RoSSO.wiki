@@ -60,6 +60,7 @@ Metric Tracking:
 - Just pass (P, problem_params) to all metrics for now
 - Start with memoryless (non-differential) metrics
 
+Low Priority:
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
 - Consider exploring different budgets B
