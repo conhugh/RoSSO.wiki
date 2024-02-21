@@ -60,6 +60,10 @@ Metric Tracking:
 - Just pass (P, problem_params) to all metrics for now
 - Start with memoryless (non-differential) metrics
 
+Multi-Agent Index Handling:
+- Check r dimension for weighted vs non-weighted objective functions
+- Compare Connor's squeeze fix with mine
+
 Low Priority:
 - Run more instances to compare against MATLAB code
 - Run more instances of multi-robot
