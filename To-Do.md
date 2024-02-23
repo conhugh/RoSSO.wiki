@@ -46,23 +46,11 @@ Eventually:
 ***
 
 ICRA Revisions:
-- Add suggested references to intro [DONE]
-- Emphasize that JAX hasn't been used much previously for multi-robot patrolling [DONE]
-- Emphasize that results are for arbitrary graph topology [DONE]
-- Mention that patrol strategy is computed offline and stored for sampling/route generation [DONE]
-- Emphasize that multi-robot results are fully distributed (no communication required) [DONE]
-- Emphasize that heatmaps show probabilities (transition matrix) [DONE]
-- Mention that choice of defense budget in results is for direct comparison [DONE]
-- Eqs. (10),(11) [DONE]
 - Update RoSSO section to reflect latest oop version of codebase [TO DO]
 
 Metric Tracking:
 - Just pass (P, problem_params) to all metrics for now
 - Start with memoryless (non-differential) metrics
-
-Multi-Agent Index Handling:
-- Check r dimension for weighted vs non-weighted objective functions
-- Compare Connor's squeeze fix with mine
 
 Low Priority:
 - Run more instances to compare against MATLAB code
