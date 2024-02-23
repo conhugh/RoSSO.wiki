@@ -47,6 +47,7 @@ Eventually:
 
 ICRA Revisions:
 - Update RoSSO section to reflect latest oop version of codebase [TO DO]
+- Main branch cleanup
 
 Metric Tracking:
 - Just pass (P, problem_params) to all metrics for now
