@@ -1,4 +1,3 @@
-To Do:
 Documentation:
 - user guide
 - readme
