@@ -15,7 +15,7 @@ Repository Cleanup/Maintenance:
 
 ***
 
-To Do (Dec.):
+To Do:
 -
 - User guide/documentation
 - docstrings (big docstring for loss functions, 1-liner for others)
