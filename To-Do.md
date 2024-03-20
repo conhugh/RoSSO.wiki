@@ -16,5 +16,15 @@ Metric Tracking:
 Low Priority:
 * Extend graph encoding/decoding to handle weighted env graphs
 
+***
 
+Connor:
+  - Brief Intro
+  - Installation
+  - Extending this repo (how to add a new metric)
+
+Yohan:
+  - Quick Start Guide
+  - Repo Architecture
+  - Extending this repo (how to add a new objective fn)
 
