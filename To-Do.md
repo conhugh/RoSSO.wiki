@@ -5,7 +5,7 @@ Documentation:
   - Quick Start Guide (how to setup and run a patrol problem)
   - Repo Architecture/Organization
   - Extending this repo (adding new objective functions, graphs, metrics, visualizations)
-  - 
+  - How to cite this work
 - docstrings (big docstring for loss functions, 1-liner for others)
 - comments
 
