@@ -1,5 +1,9 @@
 Documentation:
 - README.md
+  - Brief Intro/About Section
+  - Installation
+  - Repo Architecture/Organization
+  - 
 - docstrings (big docstring for loss functions, 1-liner for others)
 - comments
 
