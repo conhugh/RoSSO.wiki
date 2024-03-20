@@ -1,5 +1,6 @@
 To Do:
-- User guide/documentation
+Documentation:
+- user guide
 - readme
 - docstrings (big docstring for loss functions, 1-liner for others)
 
