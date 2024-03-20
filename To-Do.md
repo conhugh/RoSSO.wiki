@@ -1,5 +1,6 @@
 Documentation:
 - README.md
+  - Table of Contents
   - Brief Intro/About Section
   - Installation
   - Quick Start Guide (how to setup and run a patrol problem)
