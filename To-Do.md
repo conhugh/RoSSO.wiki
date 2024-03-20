@@ -2,8 +2,8 @@ Documentation:
 - README.md
   - Brief Intro/About Section
   - Installation
-  - Repo Architecture/Organization
   - Quick Start Guide (how to setup and run a patrol problem)
+  - Repo Architecture/Organization
   - Extending this repo (adding new objective functions, graphs, metrics, visualizations)
   - 
 - docstrings (big docstring for loss functions, 1-liner for others)
